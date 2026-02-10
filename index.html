@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Buddha - Massage Wellness</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Launch Offer Modal -->
+    <div id="offerModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <h2 class="lang-fr">🎉 Offre de Lancement Exclusive!</h2>
+                <h2 class="lang-en" style="display:none;">🎉 Exclusive Launch Offer!</h2>
+                
+                <div class="offer-price">49€</div>
+                
+                <p class="lang-fr">Séance de massage d'1 heure</p>
+                <p class="lang-en" style="display:none;">1 Hour Massage Session</p>
+                
+                <p class="offer-details lang-fr">Profitez de notre offre spéciale de lancement et découvrez l'art du massage thérapeutique à un prix exceptionnel.</p>
+                <p class="offer-details lang-en" style="display:none;">Take advantage of our special launch offer and discover the art of therapeutic massage at an exceptional price.</p>
+                
+                <button class="cta-button lang-fr" onclick="scrollToBooking()">Réserver Maintenant</button>
+                <button class="cta-button lang-en" style="display:none;" onclick="scrollToBooking()">Book Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">New Buddha</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="lang-fr">Accueil</a><a href="#home" class="lang-en" style="display:none;">Home</a></li>
+                <li><a href="#services" class="lang-fr">Services</a><a href="#services" class="lang-en" style="display:none;">Services</a></li>
+                <li><a href="#gallery" class="lang-fr">Galerie</a><a href="#gallery" class="lang-en" style="display:none;">Gallery</a></li>
+                <li><a href="#about" class="lang-fr">À Propos</a><a href="#about" class="lang-en" style="display:none;">About</a></li>
+                <li><a href="#contact" class="lang-fr">Contact</a><a href="#contact" class="lang-en" style="display:none;">Contact</a></li>
+            </ul>
+            <div class="language-switcher">
+                <button onclick="switchLanguage('fr')" class="lang-btn" id="fr-btn">FR</button>
+                <button onclick="switchLanguage('en')" class="lang-btn" id="en-btn">EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="lang-fr">Bienvenue chez New Buddha</h1>
+            <h1 class="lang-en" style="display:none;">Welcome to New Buddha</h1>
+            
+            <p class="lang-fr">Votre sanctuaire de bien-être et de relaxation</p>
+            <p class="lang-en" style="display:none;">Your sanctuary of wellness and relaxation</p>
+            
+            <button class="cta-button lang-fr" onclick="document.getElementById('offerModal').style.display='block'">Voir l'Offre Spéciale</button>
+            <button class="cta-button lang-en" style="display:none;" onclick="document.getElementById('offerModal').style.display='block'">View Special Offer</button>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title lang-fr">Nos Services</h2>
+            <h2 class="section-title lang-en" style="display:none;">Our Services</h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800');"></div>
+                    <h3 class="lang-fr">Massage Suédois</h3>
+                    <h3 class="lang-en" style="display:none;">Swedish Massage</h3>
+                    <p class="lang-fr">Technique classique pour détendre les muscles et améliorer la circulation.</p>
+                    <p class="lang-en" style="display:none;">Classic technique to relax muscles and improve circulation.</p>
+                    <span class="price">60€ / 1h</span>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=800');"></div>
+                    <h3 class="lang-fr">Massage Thaïlandais</h3>
+                    <h3 class="lang-en" style="display:none;">Thai Massage</h3>
+                    <p class="lang-fr">Étirements et pressions pour libérer les tensions profondes.</p>
+                    <p class="lang-en" style="display:none;">Stretching and pressure to release deep tensions.</p>
+                    <span class="price">70€ / 1h</span>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=800');"></div>
+                    <h3 class="lang-fr">Massage aux Pierres Chaudes</h3>
+                    <h3 class="lang-en" style="display:none;">Hot Stone Massage</h3>
+                    <p class="lang-fr">Relaxation profonde avec des pierres volcaniques chauffées.</p>
+                    <p class="lang-en" style="display:none;">Deep relaxation with heated volcanic stones.</p>
+                    <span class="price">80€ / 1h</span>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800');"></div>
+                    <h3 class="lang-fr">Massage Aromathérapie</h3>
+                    <h3 class="lang-en" style="display:none;">Aromatherapy Massage</h3>
+                    <p class="lang-fr">Massage doux avec des huiles essentielles thérapeutiques.</p>
+                    <p class="lang-en" style="display:none;">Gentle massage with therapeutic essential oils.</p>
+                    <span class="price">75€ / 1h</span>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=800');"></div>
+                    <h3 class="lang-fr">Massage des Tissus Profonds</h3>
+                    <h3 class="lang-en" style="display:none;">Deep Tissue Massage</h3>
+                    <p class="lang-fr">Pression intense pour soulager les douleurs chroniques.</p>
+                    <p class="lang-en" style="display:none;">Intense pressure to relieve chronic pain.</p>
+                    <span class="price">75€ / 1h</span>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=800');"></div>
+                    <h3 class="lang-fr">Massage Réflexologie</h3>
+                    <h3 class="lang-en" style="display:none;">Reflexology Massage</h3>
+                    <p class="lang-fr">Stimulation des points de pression des pieds et des mains.</p>
+                    <p class="lang-en" style="display:none;">Stimulation of pressure points on feet and hands.</p>
+                    <span class="price">65€ / 1h</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title lang-fr">Notre Espace</h2>
+            <h2 class="section-title lang-en" style="display:none;">Our Space</h2>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800');"></div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=800');"></div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800');"></div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=800');"></div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=800');"></div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=800');"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image" style="background-image: url('https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=800');"></div>
+                <div class="about-text">
+                    <h2 class="lang-fr">À Propos de New Buddha</h2>
+                    <h2 class="lang-en" style="display:none;">About New Buddha</h2>
+                    
+                    <p class="lang-fr">
+                        New Buddha est un centre de bien-être dédié à votre relaxation et à votre santé. 
+                        Nos thérapeutes certifiés combinent des techniques ancestrales et modernes pour 
+                        vous offrir une expérience de massage unique et personnalisée.
+                    </p>
+                    <p class="lang-en" style="display:none;">
+                        New Buddha is a wellness center dedicated to your relaxation and health. 
+                        Our certified therapists combine ancient and modern techniques to offer you 
+                        a unique and personalized massage experience.
+                    </p>
+                    
+                    <p class="lang-fr">
+                        Dans un environnement apaisant et harmonieux, laissez-vous transporter vers 
+                        un état de sérénité profonde. Chaque séance est conçue pour répondre à vos 
+                        besoins spécifiques et vous aider à retrouver l'équilibre corps-esprit.
+                    </p>
+                    <p class="lang-en" style="display:none;">
+                        In a soothing and harmonious environment, let yourself be transported to 
+                        a state of deep serenity. Each session is designed to meet your specific 
+                        needs and help you regain mind-body balance.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title lang-fr">Réservez Votre Séance</h2>
+            <h2 class="section-title lang-en" style="display:none;">Book Your Session</h2>
+            
+            <div class="contact-content">
+                <form class="contact-form" action="https://formspree.io/f/mojnjjko" method="POST">
+                    <input type="text" name="name" placeholder="Nom / Name" required>
+                    <input type="email" name="email" placeholder="Email" required>
+                    <input type="tel" name="phone" placeholder="Téléphone / Phone" required>
+                    <select name="service" required>
+                        <option value="" class="lang-fr">Choisir un service</option>
+                        <option value="" class="lang-en" style="display:none;">Choose a service</option>
+                        <option value="swedish" class="lang-fr">Massage Suédois - 60€</option>
+                        <option value="swedish" class="lang-en" style="display:none;">Swedish Massage - 60€</option>
+                        <option value="thai" class="lang-fr">Massage Thaïlandais - 70€</option>
+                        <option value="thai" class="lang-en" style="display:none;">Thai Massage - 70€</option>
+                        <option value="hotstone" class="lang-fr">Massage aux Pierres Chaudes - 80€</option>
+                        <option value="hotstone" class="lang-en" style="display:none;">Hot Stone Massage - 80€</option>
+                        <option value="aroma" class="lang-fr">Massage Aromathérapie - 75€</option>
+                        <option value="aroma" class="lang-en" style="display:none;">Aromatherapy Massage - 75€</option>
+                        <option value="deep" class="lang-fr">Massage des Tissus Profonds - 75€</option>
+                        <option value="deep" class="lang-en" style="display:none;">Deep Tissue Massage - 75€</option>
+                        <option value="reflex" class="lang-fr">Massage Réflexologie - 65€</option>
+                        <option value="reflex" class="lang-en" style="display:none;">Reflexology Massage - 65€</option>
+                        <option value="launch" class="lang-fr">🎉 Offre de Lancement - 49€</option>
+                        <option value="launch" class="lang-en" style="display:none;">🎉 Launch Offer - 49€</option>
+                    </select>
+                    <input type="date" name="date" required>
+                    <textarea name="message" placeholder="Message (optionnel / optional)" rows="4"></textarea>
+                    <button type="submit" class="cta-button lang-fr">Réserver</button>
+                    <button type="submit" class="cta-button lang-en" style="display:none;">Book</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 New Buddha. <span class="lang-fr">Tous droits réservés.</span><span class="lang-en" style="display:none;">All rights reserved.</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
